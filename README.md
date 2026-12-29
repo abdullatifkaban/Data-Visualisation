@@ -75,4 +75,4 @@ listeler ve aynı grafiği pandas, matplotlib ve seaborn ile ayrı ayrı çizip
 - İnternet bağlantısı (kurulum ve bazı veri setleri için)
 
 ---
-> Son Güncellenme Tarihi: **`7 Kasım 2026`**
+> Son Güncellenme Tarihi: **`29 Aralık 2026`**
